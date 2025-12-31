@@ -1,0 +1,12 @@
+Load the pre-trained model
+    You're a data scientist at an animal conservation company. You've been given a pre-trained machine learning model that predicts penguin species.
+    Your task is to load this model so it can be used in an API. The model has been saved using joblib.
+    A pre-trained ML model is stored in the pickle file: penguin_classifier.pkl
+
+Write a script to load the pickle file as a model. Test your script by running python3 solution.py in the terminal.
+
+Instructions
+
+    Import the library that helps you load the pre-trained models from pickle files.
+    Load the pre-trained model from the file penguin_classifier.pkl.
+    Print the type of the loaded model to verify it's loaded correctly.

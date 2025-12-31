@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  app:
+    build: .
+    volumes:
+      - ./model-info:/app/model-info
+    ports:
+      - "8001:8001"
+    command: uvicorn script:app --host 0.0.0.0 --port 8001
